@@ -1,0 +1,7 @@
+{
+  "name": "KineSport Pro",
+  "description": "An advanced sports kinesiology application designed to help athletes recover from injuries with personalized plans and estimated recovery timelines using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
